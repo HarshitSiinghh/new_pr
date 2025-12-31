@@ -1,0 +1,38 @@
+export const mockBrokers = [
+  {
+    id: "KZ-101",
+    title: "Improve Packaging Time",
+    status: "Pending",
+    submitted: "05 Jan 2025",
+    updated: "08 Jan 2025",
+    description: "Improve workflow of packaging to reduce processing time.",
+    remarks: "Awaiting supervisor review.",
+  },
+  {
+    id: "KZ-102",
+    title: "Reduce Paper Wastage",
+    status: "Approved",
+    submitted: "02 Jan 2025",
+    updated: "06 Jan 2025",
+    description: "Switch to digital docs for reduced paper usage.",
+    remarks: "Already implemented successfully.",
+  },
+  {
+    id: "KZ-103",
+    title: "New Conveyor Fix",
+    status: "In Progress",
+    submitted: "01 Jan 2025",
+    updated: "10 Jan 2025",
+    description: "Fix alignment issue for smoother movement.",
+    remarks: "Work currently ongoing.",
+  },
+  {
+    id: "KZ-104",
+    title: "Tool Storage Improvement",
+    status: "Rejected",
+    submitted: "28 Dec 2024",
+    updated: "30 Dec 2024",
+    description: "Install organized tool rack & labeling.",
+    remarks: "Rejected due to budget limit.",
+  },
+];
